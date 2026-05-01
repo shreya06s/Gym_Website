@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Burning Desire - By Arti Chhatwal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══ PART 1: HERO ══ -->
+<section id="hero">
+  <div class="particles" id="particles"></div>
+  <div class="hero-content">
+    <span class="hero-flame">&#128293;</span>
+    <h1 class="hero-title">Burning Desire</h1>
+    <div class="hero-spacer"></div>
+    <p class="hero-sub">By Arti Chhatwal</p>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<div id="scroll-wrapper">
+
+  <!-- ══ PART 2: PHOTOS CAROUSEL ══ -->
+  <section id="gallery" class="page-section">
+    <p class="section-label">Our Studio</p>
+    <h2 class="section-title">Welcome to Burning Desire</h2>
+    <div class="section-divider"></div>
+
+    <div class="carousel-outer" id="carouselOuter">
+      <button class="carousel-arrow arrow-left" id="prevBtn" aria-label="Previous">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="carousel-arrow arrow-right" id="nextBtn" aria-label="Next">
+        <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+      </button>
+      <div class="carousel-track-wrap">
+        <div class="carousel-track" id="track">
+          <div class="carousel-slide">
+            <img src="images/slide1.jpg" alt="Burning Desire Studio"/>
+            <div class="slide-caption">Women Classes</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="images/slide2.jpg" alt="Burning Desire Studio"/>
+            <div class="slide-caption">Children Classes</div>
+          </div>
+          <div class="carousel-slide video-slide">
+            <video src="images/video1.mp4" muted loop playsinline></video>
+            <div class="slide-caption">Our Training Sessions</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="images/slide3.jpg" alt="Burning Desire Studio"/>
+            <div class="slide-caption">Transform Your Body</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="images/slide4.jpg" alt="Burning Desire Studio"/>
+            <div class="slide-caption">Premium Training Experience</div>
+          </div>
+          <div class="carousel-slide video-slide">
+            <video src="images/video2.mp4" muted loop playsinline></video>
+            <div class="slide-caption">Fitness In Action</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="images/slide5.jpg" alt="Burning Desire Studio"/>
+            <div class="slide-caption">Group Fitness Classes</div>
+          </div>
+          <div class="carousel-slide">
+            <img src="images/slide6.jpg" alt="Burning Desire Studio"/>
+            <div class="slide-caption">Achieve Your Goals</div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-dots">
+        <span class="dot active" data-i="0"></span>
+        <span class="dot" data-i="1"></span>
+        <span class="dot" data-i="2"></span>
+        <span class="dot" data-i="3"></span>
+        <span class="dot" data-i="4"></span>
+        <span class="dot" data-i="5"></span>
+        <span class="dot" data-i="6"></span>
+        <span class="dot" data-i="7"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PART 3: SERVICES ══ -->
+  <section id="services" class="page-section">
+    <p class="section-label">Our Services</p>
+    <h2 class="section-title">Transform Your Body & Mind</h2>
+    <div class="section-divider"></div>
+
+    <div class="services-grid" id="servicesGrid">
+      <div class="svc-card">
+        <div class="svc-bg" style="background-image: url('images/cardio.jpg');"></div>
+        <div class="svc-overlay"></div>
+        <div class="svc-name">Cardio Training</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-bg" style="background-image: url('images/yoga.jpg');"></div>
+        <div class="svc-overlay"></div>
+        <div class="svc-name">Yoga Classes</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-bg" style="background-image: url('images/hiit.jpg');"></div>
+        <div class="svc-overlay"></div>
+        <div class="svc-name">HIIT Workouts</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-bg" style="background-image: url('images/zumba.jpg');"></div>
+        <div class="svc-overlay"></div>
+        <div class="svc-name">Zumba</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-bg" style="background-image: url('images/dance.jpg');"></div>
+        <div class="svc-overlay"></div>
+        <div class="svc-name">Dance Fitness</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-bg" style="background-image: url('images/bodytone.jpg');"></div>
+        <div class="svc-overlay"></div>
+        <div class="svc-name">Body Toning</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-bg" style="background-image: url('images/abs.jpg');"></div>
+        <div class="svc-overlay"></div>
+        <div class="svc-name">Abs Workout</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PART 4: TRANSFORMATIONS ══ -->
+  <section id="transformations" class="page-section">
+    <p class="section-label">Success Stories</p>
+    <h2 class="section-title">Body Transformations</h2>
+    <div class="section-divider"></div>
+
+    <div class="transform-carousel" id="transformCarousel">
+      <button class="transform-arrow-btn transform-prev" id="transformPrev">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="transform-arrow-btn transform-next" id="transformNext">
+        <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+      </button>
+      <div class="transform-track-wrap">
+        <div class="transform-track" id="transformTrack">
+          <!-- Slide 1 -->
+          <div class="transform-slide">
+            <div class="transform-card">
+              <div class="transform-photos">
+                <img src="images/transform1-before.jpg" alt="Before"/>
+                <img src="images/transform1-after.jpg" alt="After"/>
+              </div>
+              <div class="transform-info">
+                <div class="transform-name">Priya Sharma</div>
+                <div class="transform-stats">
+                  <div class="stat"><div class="stat-value">78</div><div class="stat-label">Before (kg)</div></div>
+                  <div class="stat"><div class="stat-value">58</div><div class="stat-label">After (kg)</div></div>
+                </div>
+                <div class="transform-kg">-20 KG Lost</div>
+              </div>
+            </div>
+            <div class="transform-card">
+              <div class="transform-photos">
+                <img src="images/transform2-before.jpg" alt="Before"/>
+                <img src="images/transform2-after.jpg" alt="After"/>
+              </div>
+              <div class="transform-info">
+                <div class="transform-name">Anjali Verma</div>
+                <div class="transform-stats">
+                  <div class="stat"><div class="stat-value">85</div><div class="stat-label">Before (kg)</div></div>
+                  <div class="stat"><div class="stat-value">62</div><div class="stat-label">After (kg)</div></div>
+                </div>
+                <div class="transform-kg">-23 KG Lost</div>
+              </div>
+            </div>
+            <div class="transform-card">
+              <div class="transform-photos">
+                <img src="images/transform3-before.jpg" alt="Before"/>
+                <img src="images/transform3-after.jpg" alt="After"/>
+              </div>
+              <div class="transform-info">
+                <div class="transform-name">Neha Gupta</div>
+                <div class="transform-stats">
+                  <div class="stat"><div class="stat-value">72</div><div class="stat-label">Before (kg)</div></div>
+                  <div class="stat"><div class="stat-value">55</div><div class="stat-label">After (kg)</div></div>
+                </div>
+                <div class="transform-kg">-17 KG Lost</div>
+              </div>
+            </div>
+            <div class="transform-card">
+              <div class="transform-photos">
+                <img src="images/transform4-before.jpg" alt="Before"/>
+                <img src="images/transform4-after.jpg" alt="After"/>
+              </div>
+              <div class="transform-info">
+                <div class="transform-name">Ritu Patel</div>
+                <div class="transform-stats">
+                  <div class="stat"><div class="stat-value">90</div><div class="stat-label">Before (kg)</div></div>
+                  <div class="stat"><div class="stat-value">65</div><div class="stat-label">After (kg)</div></div>
+                </div>
+                <div class="transform-kg">-25 KG Lost</div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="transform-slide">
+            <div class="transform-card">
+              <div class="transform-photos">
+                <img src="images/transform5-before.jpg" alt="Before"/>
+                <img src="images/transform5-after.jpg" alt="After"/>
+              </div>
+              <div class="transform-info">
+                <div class="transform-name">Kavita Singh</div>
+                <div class="transform-stats">
+                  <div class="stat"><div class="stat-value">82</div><div class="stat-label">Before (kg)</div></div>
+                  <div class="stat"><div class="stat-value">60</div><div class="stat-label">After (kg)</div></div>
+                </div>
+                <div class="transform-kg">-22 KG Lost</div>
+              </div>
+            </div>
+            <div class="transform-card">
+              <div class="transform-photos">
+                <img src="images/transform6-before.jpg" alt="Before"/>
+                <img src="images/transform6-after.jpg" alt="After"/>
+              </div>
+              <div class="transform-info">
+                <div class="transform-name">Meera Joshi</div>
+                <div class="transform-stats">
+                  <div class="stat"><div class="stat-value">45</div><div class="stat-label">Before (kg)</div></div>
+                  <div class="stat"><div class="stat-value">55</div><div class="stat-label">After (kg)</div></div>
+                </div>
+                <div class="transform-kg gain">+10 KG Gained</div>
+              </div>
+            </div>
+            <div class="transform-card">
+              <div class="transform-photos">
+                <img src="images/transform7-before.jpg" alt="Before"/>
+                <img src="images/transform7-after.jpg" alt="After"/>
+              </div>
+              <div class="transform-info">
+                <div class="transform-name">Sunita Rao</div>
+                <div class="transform-stats">
+                  <div class="stat"><div class="stat-value">75</div><div class="stat-label">Before (kg)</div></div>
+                  <div class="stat"><div class="stat-value">58</div><div class="stat-label">After (kg)</div></div>
+                </div>
+                <div class="transform-kg">-17 KG Lost</div>
+              </div>
+            </div>
+            <div class="transform-card">
+              <div class="transform-photos">
+                <img src="images/transform8-before.jpg" alt="Before"/>
+                <img src="images/transform8-after.jpg" alt="After"/>
+              </div>
+              <div class="transform-info">
+                <div class="transform-name">Pooja Mehta</div>
+                <div class="transform-stats">
+                  <div class="stat"><div class="stat-value">88</div><div class="stat-label">Before (kg)</div></div>
+                  <div class="stat"><div class="stat-value">63</div><div class="stat-label">After (kg)</div></div>
+                </div>
+                <div class="transform-kg">-25 KG Lost</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="transform-dots">
+        <span class="transform-dot active" data-i="0"></span>
+        <span class="transform-dot" data-i="1"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PART 5: REVIEWS ══ -->
+  <section id="reviews" class="page-section">
+    <p class="section-label">Testimonials</p>
+    <h2 class="section-title">What Our Members Say</h2>
+    <div class="section-divider"></div>
+
+    <div class="reviews-carousel" id="reviewsCarousel">
+      <button class="reviews-arrow-btn reviews-prev" id="reviewsPrev">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="reviews-arrow-btn reviews-next" id="reviewsNext">
+        <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+      </button>
+      <div class="reviews-track-wrap">
+        <div class="reviews-track" id="reviewsTrack">
+          <!-- Slide 1 -->
+          <div class="reviews-slide">
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">Sneha Kapoor</div>
+                <div class="review-stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                </div>
+              </div>
+              <p class="review-text">Burning Desire has completely changed my life! Arti mam is so supportive and motivating. I lost 18 kgs in just 4 months. The environment is amazing and the trainers really care about your progress.</p>
+            </div>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">Rekha Agarwal</div>
+                <div class="review-stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                </div>
+              </div>
+              <p class="review-text">Best fitness studio in the city! The Zumba classes are so fun and energetic. I never thought working out could be this enjoyable. Highly recommend to all women looking for a positive fitness journey.</p>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="reviews-slide">
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">Anita Deshmukh</div>
+                <div class="review-stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star empty">&#9733;</span>
+                </div>
+              </div>
+              <p class="review-text">I joined for yoga classes and the experience has been wonderful. Very clean facility, professional instructors, and flexible timings. My back pain has reduced significantly after just 2 months.</p>
+            </div>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">Deepika Reddy</div>
+                <div class="review-stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                </div>
+              </div>
+              <p class="review-text">My daughter loves the children classes here! She has become more active and disciplined. The instructors are very patient with kids. Thank you Burning Desire for making fitness fun for children!</p>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="reviews-slide">
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">Pallavi Nair</div>
+                <div class="review-stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                </div>
+              </div>
+              <p class="review-text">After pregnancy, I was struggling to get back in shape. Arti mam designed a special program for me and I am so happy with the results. Lost 15 kgs and feel more energetic than ever!</p>
+            </div>
+            <div class="review-card">
+              <div class="review-header">
+                <div class="review-name">Shalini Tiwari</div>
+                <div class="review-stars">
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star empty">&#9733;</span>
+                </div>
+              </div>
+              <p class="review-text">The HIIT sessions are intense but so effective! I have seen amazing changes in my stamina and strength. The music, energy, and motivation here is unmatched. Worth every penny!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-dots">
+        <span class="reviews-dot active" data-i="0"></span>
+        <span class="reviews-dot" data-i="1"></span>
+        <span class="reviews-dot" data-i="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PART 6: TRAINER ══ -->
+  <section id="trainer" class="page-section">
+    <p class="section-label">Meet Your Trainer</p>
+    <h2 class="section-title">Arti Chhatwal</h2>
+    <div class="section-divider"></div>
+
+    <div class="trainer-container" id="trainerContainer">
+      <div class="trainer-image-wrap">
+        <div class="trainer-image-frame">
+          <img src="images/trainer.jpg" alt="Arti Chhatwal - Fitness Trainer"/>
+        </div>
+        <div class="trainer-badge">
+          <span class="badge-years">10+</span>
+          <span class="badge-text">Years Experience</span>
+        </div>
+      </div>
+      <div class="trainer-content">
+        <h3 class="trainer-name">Arti Chhatwal</h3>
+        <p class="trainer-tagline">Transforming Lives, One Workout at a Time</p>
+
+        <p class="trainer-bio">
+          With over <strong>10 years of experience</strong> in the fitness industry, Arti Chhatwal has dedicated her life to helping people achieve their dream physique. Her passion for fitness and genuine care for her clients has made Burning Desire one of the most trusted fitness studios.
+        </p>
+
+        <div class="trainer-achievements">
+          <div class="achievement">
+            <div class="achievement-icon">🏆</div>
+            <div class="achievement-text">
+              <span class="achievement-title">Award-Winning Trainer</span>
+              <span class="achievement-desc">Multiple fitness excellence awards</span>
+            </div>
+          </div>
+          <div class="achievement">
+            <div class="achievement-icon">💪</div>
+            <div class="achievement-text">
+              <span class="achievement-title">500+ Transformations</span>
+              <span class="achievement-desc">Successful weight loss & gain journeys</span>
+            </div>
+          </div>
+          <div class="achievement">
+            <div class="achievement-icon">🎯</div>
+            <div class="achievement-text">
+              <span class="achievement-title">Personalized Approach</span>
+              <span class="achievement-desc">Custom plans for every body type</span>
+            </div>
+          </div>
+          <div class="achievement">
+            <div class="achievement-icon">❤️</div>
+            <div class="achievement-text">
+              <span class="achievement-title">Holistic Wellness</span>
+              <span class="achievement-desc">Mind, body & nutrition guidance</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="trainer-quote">
+          "Every body is different, every goal is unique. My mission is to guide you on YOUR personal journey to becoming the healthiest, happiest version of yourself."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PART 7: LOCATION & TIMINGS ══ -->
+  <section id="location" class="page-section">
+    <p class="section-label">Find Us</p>
+    <h2 class="section-title">Location & Class Timings</h2>
+    <div class="section-divider"></div>
+
+    <div class="location-container" id="locationContainer">
+      <!-- Left: Map & Address -->
+      <div class="location-left">
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.7!2d77.44!3d28.69!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390c6c5e5e5e5e5e%3A0x0!2sRaj%20Nagar%20Extension%2C%20Ghaziabad!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="address-card">
+          <div class="address-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="address-details">
+            <h4>Studio Address</h4>
+            <p>R-10, VVIP Assets</p>
+            <p>Raj Nagar Extension, Ghaziabad</p>
+            <p>Uttar Pradesh, India</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Batch Timings -->
+      <div class="location-right">
+        <div class="timings-card">
+          <div class="timings-header">
+            <span class="timings-icon">👩</span>
+            <h3>Women's Batches</h3>
+          </div>
+          <div class="timings-grid">
+            <div class="timing-slot">
+              <span class="slot-time">8:00 - 9:00</span>
+              <span class="slot-label">Morning</span>
+            </div>
+            <div class="timing-slot">
+              <span class="slot-time">9:00 - 10:00</span>
+              <span class="slot-label">Morning</span>
+            </div>
+            <div class="timing-slot">
+              <span class="slot-time">10:00 - 11:00</span>
+              <span class="slot-label">Morning</span>
+            </div>
+            <div class="timing-slot">
+              <span class="slot-time">5:00 - 6:00</span>
+              <span class="slot-label">Evening</span>
+            </div>
+            <div class="timing-slot">
+              <span class="slot-time">7:00 - 8:00</span>
+              <span class="slot-label">Evening</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timings-card children">
+          <div class="timings-header">
+            <span class="timings-icon">👧</span>
+            <h3>Children's Batch</h3>
+          </div>
+          <div class="timings-grid single">
+            <div class="timing-slot highlight">
+              <span class="slot-time">6:00 - 7:00</span>
+              <span class="slot-label">Evening</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="contact-person">
+            <span class="contact-label">Contact</span>
+            <span class="contact-name">Arti Chhatwal</span>
+          </div>
+          <a href="tel:+919876543210" class="contact-phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>+91 98765 43210</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PART 8: QUOTE ══ -->
+  <section id="quote">
+    <div class="quote-content" id="quoteContent">
+      <div class="quote-icon">&#128293;</div>
+      <p class="quote-text">"Your Transformation Starts Here"</p>
+      <a href="tel:+919876543210" class="join-now-btn">
+        <span>Join Now</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+      <p class="quote-author">Burning Desire - By Arti Chhatwal</p>
+    </div>
+  </section>
+
+</div>
+
+<!-- ══ LIGHTBOX MODAL ══ -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <div class="lightbox-content">
+    <div class="lightbox-photos">
+      <div class="lightbox-photo-wrap">
+        <span class="lightbox-label">Before</span>
+        <img id="lightboxBefore" src="" alt="Before"/>
+      </div>
+      <div class="lightbox-arrow">
+        <svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg>
+      </div>
+      <div class="lightbox-photo-wrap">
+        <span class="lightbox-label after">After</span>
+        <img id="lightboxAfter" src="" alt="After"/>
+      </div>
+    </div>
+    <div class="lightbox-info">
+      <h3 id="lightboxName"></h3>
+      <div class="lightbox-stats">
+        <div class="lightbox-stat">
+          <span class="lightbox-stat-value" id="lightboxBeforeKg"></span>
+          <span class="lightbox-stat-label">Before</span>
+        </div>
+        <div class="lightbox-stat">
+          <span class="lightbox-stat-value" id="lightboxAfterKg"></span>
+          <span class="lightbox-stat-label">After</span>
+        </div>
+      </div>
+      <div class="lightbox-result" id="lightboxResult"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
